@@ -48,7 +48,9 @@ const DATA = {
   ],
 
   hackathons: [
-    { name: "Smart India Hackathon (SIH)", org: "UPES", year: "2026", achievement: "Cleared the internal hackathon round and secured a place among the top 50 teams.", project: "WeatherGPT", proof: "assets/images/sih.jpeg" }
+    { name: "Smart India Hackathon (SIH)", org: "UPES", year: "2026", achievement: "Cleared the internal hackathon round and secured a place among the top 50 teams.", project: "WeatherGPT", proof: "assets/images/sih.jpeg" },
+
+    { name: "Unstop Adobe Hackathon", org: "UPES", year: "2026", achievement: "Participated and cleared 1st Round", project: "Coding based", proof: "assets/images/unstop.jpeg"}
   ],
 
   achievements: [
