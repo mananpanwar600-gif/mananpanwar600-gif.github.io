@@ -50,11 +50,11 @@ const DATA = {
   hackathons: [
     { name: "Smart India Hackathon (SIH)", org: "UPES", year: "2026", achievement: "Cleared the internal hackathon round and secured a place among the top 50 teams.", project: "WeatherGPT", proof: "assets/images/sih.jpeg" },
 
-    { name: "Unstop Adobe Hackathon", org: "UPES", year: "2026", achievement: "Participated and cleared 1st Round", project: "Coding based", proof: "assets/images/unstop.jpeg"}
+    { name: "Unstop Adobe Hackathon", org: "UPES", year: "2026", achievement: "Participated and cleared 1st Round", project: "Coding based", proof: "assets/images/unstop.png"}
   ],
 
   achievements: [
-    { title: "Top 10 in Class 10", description: "Top 10 academic performance in Class 10 (94%).", proof: "" },
+    { title: "Top 10 in Class 10", description: "Top 10 academic performance in Class 10 (94%).", proof: "assets/certificate/Top 10.pdf" },
     { title: "2nd Place in Mathematics Olympiad", description: "Secured 2nd position in inter state mathematics olympiad organized by Siksha Darshan Foundation.", proof: "assets/images/olym.jpeg" }
   ],
 
